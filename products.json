@@ -1,0 +1,370 @@
+[
+   {
+        "title": "Turkey Meat 1 Kg",
+        "price": 990.00,
+        "description": "fresho! products is our in-house brand of fresh meat, poultry and seafood. We take utmost care in selecting the best suppliers to provide you with high-quality and succulent products. Every product is stored in our cold storage right until your doorstep ensuring freshness and utmost hygiene. Additionally, every product is packed using food-grade plastic which provides a nourishing and wholesome environment.",
+        "category": "Fresh Meat",
+        "images": ["TurkeyMeat.png"]
+    },
+
+    {
+        "title": "Mutton Mince, 450 g",
+        "price": 539,
+        "description": "fresho!! Mutton Mince 450 g is a versatile ingredient commonly used in a range of dishes, such as kebabs, meatballs, burgers, and curries, where it absorbs spices and flavours well. Mutton Mince is appreciated for its rich taste and tender texture, making it ideal for quick cooking methods. It serves as a convenient option for creating hearty, flavourful meals that can be easily prepared and enjoyed.",
+        "category": "Fresh Meat",
+        "images": ["Mutton1.png", "Mutton2.png","Mutton3.png"]
+    },
+
+    {
+        "title": "Mutton Liver, 900 g (25-32 pcs)",
+        "price": 688,
+        "description": "fresho!! Mutton Liver 450 g 0 (13-16 pcs) is a high-quality product sourced from the best farms in India. The liver is carefully processed and proportioned to ensure freshness and tenderness. It can be prepared in various ways, such as frying, grilling, or slow-cooking, to absorb spices and seasonings effectively. Mutton Liver is a versatile ingredient that pairs well with bold flavours and is commonly found in traditional dishes like liver curry or liver fry. It can be served with rice, bread, or as part of a larger meal, making it a favourite in many regional cuisines..",
+        "category": "Fresh Meat",
+        "images": ["MuttonLiver.png"]
+    },
+
+    {
+        "title": "Delicious Chicken - Precut, Skinless, 500 g",
+        "price": 230,
+        "description": "High on calories and low on fat, this Pre-cut chicken without skin is full of nutrition and makes any chicken recipe delightful.",
+        "category": "Fresh Meat",
+        "images": ["Chicken.png"]
+    },
+
+    {
+        "title": "Malabar Prawns - Fresh & Juicy, Marinated, Ready To Cook, 450 g (22-28 pcs 16-20 g each)",
+        "price": 812,
+        "description": "Kerala's Signature dish Malabar prawns, a specialty of the South Indian coast it finds its exclusive presence in Malabar Cuisine. Prawns marinated in slow-roasted Indian spices and this recipe has a burst of flavour with the tanginess and good amount of spice, which gives a wholesome meal. Serves 2-3 people and takes 10-15 minutes to prepare. The prawns are 30/40 size, 15-20 grams each, and come with 22-28 pieces.",
+        "category": "Fresh Meat",
+        "images": ["Prawns.png"]
+    },
+
+    {
+        "title": "Raw Kadaknath - Whole, With Skin, Tender & Juicy, 1 pc (1.3 kg - 1.5 kg)",
+        "price": 985,
+        "description": "Kadaknath is also famously called kali masi, it is an Indian breed of chicken that is known to be extremely healthy. It is a meat of matured chicken, its taste and texture are quite subtle and it's tender in nature. The Kadaknath chicken gravy has a long-lasting flavour making the chicken lip-smacking. Order this fresh meat from Big Basket online and have it delivered to your doorstep.",
+        "category": "Fresh Meat",
+        "images": ["Kadaknath1.png","Kadaknath2.png"]
+    },
+
+    {
+        "title": "Total Fresh Chilled Chicken - Lollipop, 400 g",
+        "price": 225,
+        "description": "Total Chicken is reared at our own farms and delicately processed at our state-of-the-art facilities with imported machinery, meeting high biosecurity and hygiene standards. From farm to fork, Total Fresh Chilled Chicken Lollipop ticks all the boxes in terms of safety, quality and health. Birds are fed with nutritious feed from our own feed mills. Antibiotic residue free.",
+        "category": "Fresh Meat",
+        "images": ["ChickenLollipop1.png","ChickenLollipop2.png","ChickenLollipop3.png"]
+    },
+
+    {
+        "title": "Chicken Wings, 450 g (8-10 pcs)",
+        "price": 149,
+        "description": "Chicken Wings are a beloved cut, celebrated for their rich flavour and tender meat, making them ideal for a variety of cooking methods. Often enjoyed as a snack or appetiser, wings can be baked, fried, or grilled and are perfect for soaking up marinades and sauces. Whether tossed in spicy buffalo sauce, coated in barbecue glaze, or served with a side of dipping sauce, chicken wings are a crowd-pleaser for gatherings and events. Their versatility and ease of preparation make them a popular choice for any occasion.",
+        "category": "Fresh Meat",
+        "images":["ChickenWings.png"]
+    },
+    
+    {
+        "title": "Chicken Gizzard, 1 kg (38-45 pcs)",
+        "price": 342,
+        "description": "Chicken Gizzard is a unique and flavourful organ meat that adds a distinct taste to various dishes. Known for its firm texture, gizzards are often used in soups, stews, and stir-fries, where they absorb flavours beautifully. They can also be marinated and grilled, pan-fried, or sautéed for a delicious snack or appetiser. Rich in protein, chicken gizzards are a versatile ingredient that can be seasoned with a variety of spices and herbs, making them an exciting addition to your culinary repertoire.",
+        "category": "Fresh Meat",
+        "images": ["ChickenGizard.png"]
+    },
+
+    {
+        "title": "Lamb Mutton Boneless, 250 g (7-9 pcs)",
+        "price": 449,
+        "description": "Mutton Lamb Boneless is a premium cut of lamb, offering tender, lean meat without the bone, perfect for a wide range of dishes. Its versatility makes it ideal for curries, stir-fries, kebabs, and stews, where the meat absorbs flavours well and remains juicy. Boneless lamb is easy to cook, allowing for quicker preparation and even cooking. Whether used in traditional recipes or modern cuisine, Mutton Lamb Boneless provides a rich, hearty base for various meals, offering convenience and flavour.",
+        "category": "Fresh Meat",
+        "images": ["Lamb.png"]
+    },
+    {
+        "title":"Queen Margherita Pizza",
+         "price":"249",
+         "description":"Our signature pizza crust loaded with Classic Mozzarella Cheese + Cheddar Cheese",
+          "category":"FastFood",
+          "images":["veg_pizza1.png"]
+    },
+
+     {
+        "title":"Mr Cheese Burger",
+         "price":"49",
+         "description":"Indulge in a mouthwatering combination of savory flavors and perfectly balanced textures, delivering a delightful bite every time.",
+          "category":"FastFood",
+          "images":["burgur1.png"]
+    },
+
+     {
+        "title":"Afghani Malai Chaap",
+         "price":"160",
+         "description":"Soft and juicy chaap marinated in a rich blend of cream, cheese, and aromatic spices, grilled to perfection for a smoky and flavorful taste. A creamy North Indian delicacy perfect for starters, parties, and indulgent cravings.",
+          "category":"FastFood",
+          "images":["malaichaap1.png"]
+    },
+
+     {
+        "title":"Samosa",
+         "price":"60",
+         "description":"Haldiram’s Samosa is a delightful Indian snack, full of flavors in every bite. It is a triangle-shaped pocket, filled with delectable potato fillings.",
+          "category":"FastFood",
+          "images":["samosa1.png",""]
+    },
+     {
+        "title":"Veg.Manchurian",
+         "price":"",
+         "description":"Crispy vegetable balls tossed in spicy and tangy Manchurian sauce, perfect as a starter or snack.",
+          "category":"",
+          "images":["manchurian1.png","manchurian2.png"]
+    },
+
+     {
+        "title":"Veg Hakka Noodles",
+         "price":"169",
+         "description":"Fresh, assorted, stir fried veggies combined with noodles for a flavoursome treat to your taste buds.",
+          "category":"FastFood",
+          "images":["noodles1.png","noodles2.png"]
+    },
+
+     {
+        "title":"Veg Momos (6pcs)",
+         "price":"90",
+         "description":"Steamed dumplings filled with a flavorful mix of vegetables, herbs, and mild spices. Served with a tangy and spicy dipping sauce.",
+          "category":"FastFood",
+          "images":["vegMomo1.png","vegMomo1.png"]
+    },
+
+     {
+        "title":"Paneer Tikka",
+         "price":"209",
+         "description":"Juicy Cubes Of Marinated Paneer Grilled To Perfection, Bursting With Smoky Tandoori Flavors And Spices, Offering A Melt-In-Your-Mouth Experience.",
+          "category":"FastFood",
+          "images":["paneerTikka1.png","paneerTikka"]
+    },
+
+     {
+        "title":"Creamy Pesto Pasta",
+         "price":"179",
+         "description":"Comes with 2 Garlic Breads, Serves 1] Creamy Pesto Sauce | No Added Veggies | Penne Pasta",
+          "category":"FastFood",
+          "images":["pasta1.png", "pasta2.png"]
+    },
+     {
+        "title":"Chilli Potato",
+         "price":"120",
+         "description":"Crispy potato fingers tossed in spicy Indo-Chinese sauce — tangy, mildly sweet, and full of bold flavour.",
+          "category":"FastFood",
+          "images":["chilliPotato1.png","chilliPotato2.png"]
+    },
+    {
+        "title":"Bottle Gourd[lauki]",
+         "price":"66",
+         "description":"Light, hydrating7 perfect for soups or halwa",
+          "category":"Vegetable",
+          "images":["lauki1.png","lauki2.png"]
+    },
+
+    {
+        "title":"onion(Pyaaz)",
+         "price":"29",
+         "description":"Zero Sprouting, Zero Smut",
+          "category":"Vegetable",
+          "images":["onion1.png","onion2.png","onion3.png","onion4.png"]
+    },
+
+    {
+        "title":"Lady's Fingre (Bhindi)",
+         "price":"16",
+         "description":"Fiber-rich,fresh & great for bhindi fry or curry",
+          "category":"Vegetable",
+          "images":["bhindi1.png","bhindi2.png","bhindi3.png","bhindi4.png"]
+    },
+
+     {
+        "title":"Ginger(Adrak)",
+         "price":"54",
+         "description":"Anti-inflammatory, boosts immunity, for teas/curries",
+          "category":"Vegetable",
+          "images":["adrak1.png"]
+    },
+
+     {
+        "title":"Potato(Aloo)",
+         "price":"22",
+         "description":"Agra's finest potatoes, great for fries, mash & curries",
+          "category":"Vegetable",
+          "images":["potato1.png","potato2.png","potato3.png","potato4.png"]
+    },
+
+     {
+        "title":"Capsicum Tricolour",
+         "price":"116",
+         "description":"Colorful, crunchy & great in pizzas and sauties",
+          "category":"Vegetable",
+          "images":["capsicum1.png","capsicum2.png"]
+    },
+
+
+     {
+        "title":"Mushroom",
+         "price":"45",
+         "description":"Plum, earthy flavour for stir- fries& soups!",
+          "category":"Vegetable",
+          "images":["mushroom1.png"]
+    },
+
+     {
+        "title":"Spring Onion(Hara Pyaaz)",
+         "price":"34",
+         "description":"Fresh, nutritious & perfect for stir-fries",
+          "category":"Vegetable",
+          "images":["haraPyaaz1.png"]
+    },
+     {
+        "title":"Coriander Leaves(Hara dhaniya)",
+         "price":"14",
+         "description":"Fresh, aromatic, detox, garnish for soups & curries",
+          "category":"Vegetable",
+          "images":["haraDhaniya1.png"]
+    },
+     {
+        "title":"Tomato(Tamatar)",
+         "price":"34",
+         "description":"Juciy, tangy & ideal for all Indian curries",
+          "category":"Vegetable",
+          "images":["tomato1.png","tomato2.png"]
+    },
+
+     {
+        "title":"French Beans(Phaliyaan)",
+         "price":"33",
+         "description":"Crisp, fiber-rich & great for dry sabzis",
+          "category":"Vegetable",
+          "images":["beans1.png"]
+    },
+
+    {
+      "title":"Mango",
+       "price":"51",
+       "description":"Best for immediate consumption",
+       "category":"Fruits",
+       "images":["mango1.png","mango2.png"]
+    },
+    {
+      "title":"Watermelon(Tarbuj)",
+       "price":"80",
+       "description":"Chemical free, naturally ripened on vines",
+       "category":"Fruits",
+       "images":["watermelon1.png"]
+    },
+    {
+      "title":"Orange",
+       "price":"100",
+       "description":"Tender intensely sweet with midly tangy, juice flesh, thin zippery skin and floral aroma.",
+       "category":"Fruits",
+       "images":["orange.1png"]
+    },
+    {
+      "title":"White flesh dagron Fruit",
+       "price":"80",
+       "description":"Mildly sweet exotic with superfood with nutrients",
+       "category":"Fruits",
+       "images":["dragonFruit1.png"]
+    },
+    {
+      "title":"Apple",
+       "price":"118",
+       "description":"Everyday sweet, crisp and juicy with a balanced flavor",
+       "category":"Fruits",
+       "images":["apple1.png","apple2.png"]
+    },
+    {
+      "title":"Papaya",
+       "price":"105",
+       "description":"Juicy with a balanced flavor",
+       "category":"Fruits",
+       "images":["papaya.png"]
+    },
+    {
+      "title":"Avocado",
+       "price":"85",
+       "description":"Creamy and soft, great for spreads or salads.",
+       "category":"Fruits",
+       "images":["acovado.png"]
+    },
+    {
+      "title":"Peach",
+       "price":"49",
+       "description":"Juic,tender flesh with intense sweetness,subtle tang& floral aroma, velvety,fuzzy skin",
+       "category":"Fruits",
+       "images":["peach1.png"]
+    },
+    {
+      "title":"Pineapple",
+       "price":"147",
+       "description":"Naturally sweet, full of vitamin C.",
+       "category":"Fruits",
+       "images":["pineapple1.png","pineapple2.png","pineapple3.png"]
+    },
+
+     {
+      "title":"Pomegranate",
+       "price":"100",
+       "description":"Bright red, juicy seeds, antioxidant-packed",
+       "category":"Fruits",
+       "images":["pomegranate1.png","pomegranate2.png"]
+    },
+    {
+      "title":"Amul Masti Pouch Curd",
+       "price":"35",
+       "description":"Creamy & Tangy Probiotic Yogurt",
+       "category":"Dairy",
+       "images":["dahi1.png","dahi2.png"]
+    },
+    {
+      "title":"Amul Full Cream Milk",
+       "price":"41",
+       "description":"Rich and creamy full fat-milk",
+       "category":"Dairy",
+       "images":["milk1.png","milk2.png"]
+    },
+   
+    {
+      "title":"Amul Salted Butter",
+       "price":"65",
+       "description":"Fresh and creamy pasteurized butter",
+       "category":"Dairy",
+       "images":["butter1.png","butter2.png","butter3.png"]
+    },
+    {
+      "title":"Amul Blend Diced Cheese",
+       "price":"125",
+       "description":"prefect Blend of Creamy Mozzarella & sharp Cheddar in Every Bite",
+       "category":"Dairy",
+       "images":["cheeze1.png","cheese2.png","cheese3.png"]
+    },
+
+    {
+      "title":"Mother Dairy Fresh Paneer",
+       "price":"100",
+       "description":"Soft paneer made from fresh milk",
+       "category":"Dairy",
+       "images":["paneer1.png","paneer2.png"]
+    },
+
+    {
+      "title":"Amul Fresh Cream",
+       "price":"75",
+       "description":"smooth and creamy",
+       "category":"Dairy",
+       "images":["cream1.png","cream2.png","cream3.png"]
+    },
+    {
+      "title":"Harvest Gold-100% Atta Bread",
+      "price":"40",
+      "description":"Zero Maida",
+      "category":"Dairy",
+      "images":["bread1.png","bread2.png","bread3.png"]
+    }
+   
+
+]
